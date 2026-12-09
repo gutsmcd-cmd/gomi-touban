@@ -1,0 +1,39 @@
+{
+ "name": "Trash Duty",
+ "short_name": "Trash Duty",
+ "description": "A personal trash-day calendar you fill in yourself — free, no ads, no login, offline.",
+ "start_url": "/trash-duty/",
+ "display": "standalone",
+ "background_color": "#F3F8F4",
+ "theme_color": "#166534",
+ "lang": "en",
+ "scope": "/trash-duty/",
+ "id": "/trash-duty/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/trash-duty/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/trash-duty/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/trash-duty/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/trash-duty/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
